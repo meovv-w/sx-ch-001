@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "n_per_template": 6,
+  "extra_random_chains": 15,
+  "noise_std": 0.06,
+  "dampening": 0.30,
+  "aggregation_methods": [
+    "naive_multiply",
+    "log_odds",
+    "bayesian",
+    "noisy_or",
+    "dampened"
+  ],
+  "stopping": {
+    "max_hops": 6,
+    "confidence_floor": 0.05,
+    "ci_threshold": 0.15,
+    "gain_threshold": 0.01
+  },
+  "calibration_bins": 10,
+  "method_params": {
+    "log_odds": { "prior": 0.35, "weight_decay": 0.85 },
+    "bayesian": { "prior": 0.35, "evidence_strength": 0.6 },
+    "noisy_or": { "leak_probability": 0.02, "mechanism_decay": 0.9 },
+    "dampened": { "dampening_factor": 0.35 }
+  }
+}
